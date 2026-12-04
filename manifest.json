@@ -1,18 +1,18 @@
 {
   "files": [],
   "app": {
-    "versionCode": 27,
-    "versionName": "1.13.0",
-    "url": "https://raw.githubusercontent.com/habalyero11/mic-key-updates/main/mic-key-1.13.0.apk",
-    "sha256": "60067d139860f17f17935949ccddab8d4c0d426421fde689198d394482aae955",
-    "notes": "Crowd Score: after each song, guests vote 1 to 5 stars on their phones. Turn it on in Settings, Scoring, Score Mode\nReactions: hearts, laughs, fire, claps and Encore from guests' phones float up the side of the stage\nDedications: reserve a song for someone, like \"For Lola\", and it shows on the song's title card\nThe Lobby: between songs the stage shows who's up next, who it's for, the QR code to join, and tonight's top scores\nHost Lock and Rental: Settings behind a PIN, and paid time or songs that lock the stage when they run out\nA new dark glass control panel on the stage, in your theme's colours\nThe Pitch Guide works without a microphone now: the melody's notes fly into a glowing line and spark as they hit. Turn it on or off in Settings, Lyrics & Countdown\nReal applause, cheers and a party horn, and drum sounds played on the SoundFont, instead of made-up sounds"
+    "versionCode": 28,
+    "versionName": "1.14.0",
+    "url": "https://raw.githubusercontent.com/habalyero11/mic-key-updates/main/mic-key-1.14.0.apk",
+    "sha256": "5e1becb5e8025b1c7e00c09224744bdc94477ceb9ed637239cbe8bb1801d807b",
+    "notes": "Keypad dock: Find, The line, Sound pads and the Quick deck open along the bottom of the keypad. Find types names with the number keys, the old phone way\nSong intro styles: Spotlight, Cinema, Marquee sign, Ticket and Minimal, with your own fonts, colours and size. Settings, Song Intro\nBreaks can show words, your pictures (several, taking turns), or music bars that move with the song\nSelect a Song: LED, Glass, Neon tube or plain numbers, and the prompt's size\nRemote Buttons: teach any button on your remote a job, and a button tester shows what each button does\nSound pads: a Boo pad, up to six of your own sounds, pad volume and One at a time\nYour own fonts: put .ttf or .otf files in the \"fonts\" folder, or add them in Settings, Stage Text\nChorus songs: an MP3 and its MIDI can play together, with a balance between them\nBackground size for videos and photos, a separate size for karaoke videos, and any camera, including USB cameras, upside down too\nPhone remote: favourites, sort by title, artist or number, a song sheet, Play from the line, sound pads and quicker updates\nAlso in this version: the Pitch guide button on the stage panel, and pictures or GIFs during breaks"
   },
   "windows": {
-    "versionCode": 27,
-    "versionName": "1.13.0",
-    "url": "https://github.com/habalyero11/mic-key-updates/releases/download/windows-1.13.0/Mic-Key-1.13.0.msi",
-    "sha256": "21b3c799d6c735f1e93e6c942a99da667d1d5e43d4bb427794f57cfd6fd4f840",
-    "notes": "Crowd Score: after each song, guests vote 1 to 5 stars on their phones. Turn it on in Settings, Scoring, Score Mode\nReactions: hearts, laughs, fire, claps and Encore from guests' phones float up the side of the stage\nDedications: reserve a song for someone, like \"For Lola\", and it shows on the song's title card\nThe Lobby: between songs the stage shows who's up next, who it's for, the QR code to join, and tonight's top scores\nHost Lock and Rental: Settings behind a PIN, and paid time or songs that lock the stage when they run out\nA new dark glass control panel on the stage, in your theme's colours\nThe Pitch Guide works without a microphone now: the melody's notes fly into a glowing line and spark as they hit. Turn it on or off in Settings, Lyrics & Countdown\nReal applause, cheers and a party horn, and drum sounds played on the SoundFont, instead of made-up sounds"
+    "versionCode": 28,
+    "versionName": "1.14.0",
+    "url": "https://github.com/habalyero11/mic-key-updates/releases/download/windows-1.14.0/Mic-Key-1.14.0.msi",
+    "sha256": "f2a5a8a054ecfd349ad39cc2a15eaf7027493ca6c204faa1e499c85fd1b4ea63",
+    "notes": "Keypad dock: Find, The line, Sound pads and the Quick deck open along the bottom of the keypad. Find types names with the number keys, the old phone way\nSong intro styles: Spotlight, Cinema, Marquee sign, Ticket and Minimal, with your own fonts, colours and size. Settings, Song Intro\nBreaks can show words, your pictures (several, taking turns), or music bars that move with the song\nSelect a Song: LED, Glass, Neon tube or plain numbers, and the prompt's size\nRemote Buttons: teach any button on your remote a job, and a button tester shows what each button does\nSound pads: a Boo pad, up to six of your own sounds, pad volume and One at a time\nYour own fonts: put .ttf or .otf files in the \"fonts\" folder, or add them in Settings, Stage Text\nChorus songs: an MP3 and its MIDI can play together, with a balance between them\nBackground size for videos and photos, a separate size for karaoke videos, and any camera, including USB cameras, upside down too\nPhone remote: favourites, sort by title, artist or number, a song sheet, Play from the line, sound pads and quicker updates\nAlso in this version: the Pitch guide button on the stage panel, and pictures or GIFs during breaks"
   },
   "packs": [
     {
